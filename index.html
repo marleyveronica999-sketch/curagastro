@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chá CuraGastro - Alívio Natural da Gastrite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo">🌿 CuraGastro</div>
+    <nav class="site-nav">
+      <a href="#hero">Início</a>
+      <a href="#benefits">Benefícios</a>
+      <a href="#testimonials">Depoimentos</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#order">Pedido</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="section section-hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Está Na Hora de dizer Adeus a Sua Dor Intensa de Gastrite</h1>
+      <p class="hero-text">O <strong>Chá CuraGastro</strong> é 100% natural e ajuda a eliminar dores, queimação e azia em poucos dias.</p>
+      <button class="btn btn-primary" onclick="scrollToSection('quiz')">Fazer o Quiz</button>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section id="benefits" class="section section-benefits">
+    <h2 class="section-title">Benefícios do Chá CuraGastro</h2>
+    <div class="benefits-cards">
+      <div class="card card-benefit">🌿 Reduz a queimação</div>
+      <div class="card card-benefit">💧 Protege o estômago</div>
+      <div class="card card-benefit">🍵 Alivia dores e náuseas</div>
+      <div class="card card-benefit">✅ 100% natural e seguro</div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="section section-testimonials">
+    <h2 class="section-title">Depoimentos Reais</h2>
+    <p class="section-text">Veja o que dizem nossos clientes (adicione imagens manualmente):</p>
+    <div class="testimonials-container">
+      <div class="card card-testimonial">Depoimento 1</div>
+      <div class="card card-testimonial">Depoimento 2</div>
+      <div class="card card-testimonial">Depoimento 3</div>
+    </div>
+  </section>
+
+  <!-- Quiz Section -->
+  <section id="quiz" class="section section-quiz">
+    <h2 class="section-title">Descubra se você sofre de gastrite</h2>
+    <div class="quiz-box">
+      <form id="quizForm">
+        <div class="quiz-question">
+          <p>1️⃣ Você sente dores ou queimação no estômago?</p>
+          <label><input type="radio" name="q1" value="sim"> Sim</label>
+          <label><input type="radio" name="q1" value="as vezes"> Às vezes</label>
+          <label><input type="radio" name="q1" value="nao"> Raramente</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>2️⃣ Essas dores aparecem depois de comer ou em jejum?</p>
+          <label><input type="radio" name="q2" value="depois"> Depois de comer</label>
+          <label><input type="radio" name="q2" value="jejum"> Em jejum</label>
+          <label><input type="radio" name="q2" value="ambos"> Nos dois casos</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>3️⃣ Costuma tomar café, refrigerante ou comidas muito temperadas?</p>
+          <label><input type="radio" name="q3" value="sim"> Sim</label>
+          <label><input type="radio" name="q3" value="nao"> Não</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>4️⃣ Já sentiu enjoo, náuseas ou estômago cheio mesmo com pouca comida?</p>
+          <label><input type="radio" name="q4" value="sim"> Sim</label>
+          <label><input type="radio" name="q4" value="nao"> Não</label>
+        </div>
+
+        <button type="button" class="btn btn-primary" onclick="showQuizResult()">Ver Resultado</button>
+      </form>
+      <div id="quizResult" class="quiz-result"></div>
+    </div>
+  </section>
+
+  <!-- Order Section -->
+  <section id="order" class="section section-order">
+    <h2 class="section-title">Preencha para solicitar seu Chá CuraGastro</h2>
+    <form id="orderForm" class="order-form">
+      <input type="text" id="name" placeholder="Seu nome" required>
+      <input type="text" id="city" placeholder="Sua cidade" required>
+      <input type="text" id="phone" placeholder="Seu número de celular" required>
+      <button type="button" class="btn btn-primary" onclick="sendOrder()">Enviar os dados ao WhatsApp</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>© 2025 Chá CuraGastro. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
